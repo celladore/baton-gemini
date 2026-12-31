@@ -1,0 +1,10 @@
+{
+  "canonical": "https://github.com/celladore/celladore-plugins.git",
+  "commit": "5d0e85c5140dc96361d13492f93703d7a4e1dc1f",
+  "host": "gemini",
+  "license_blob": "e37944b9063077c41f358a87b37f04338c95c7d1",
+  "release_tag": "baton-v0.2.9-preview",
+  "subtree": "plugins/baton/providers/gemini",
+  "tree": "00267bf236b6559c589a043a7f072af38bf26008",
+  "version": "0.2.9"
+}
